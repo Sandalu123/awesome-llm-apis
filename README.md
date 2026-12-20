@@ -49,6 +49,9 @@ These APIs offer powerful LLM capabilities with flexible pricing models.
 | Gemini-2.0-Flash-001 | Google | 0.10 | 0.40 | 1,000k | 8,192 | [Google AI](https://ai.google.dev/) |
 | Qwen2.5-Max | Alibaba | 1.60 | 6.40 | 32k | 8,192 | [Qwen AI](https://qwen.ai/) |
 | Qwen-Plus-0125 | Alibaba | 0.40 | 1.20 | 131k | 8,192 | [Qwen AI](https://qwen.ai/) |
+| DeepSeek-V4.1-Flash Uncensored | SealedIn (router) | 0.35 | 1.40 | 1M | 384K | [SealedIn model catalog](https://sealedin.ai/models) |
+
+SealedIn is a privacy-focused router with no account or registration, offering uncensored models and abliterated routes. Prices above are USD per million tokens, checked December 20, 2026; inference is prepaid and MCP discovery is free.
 
 ## How to Choose the Right LLM Model or API? 🤔
 
