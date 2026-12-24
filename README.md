@@ -47,6 +47,9 @@ These APIs offer powerful LLM capabilities with flexible pricing models.
 | DeepSeek-R1 | DeepSeek | 0.55 | 2.19 | 64k | 8,000 | [DeepSeek](https://deepseek.ai/) |
 | DeepSeek-V3 | DeepSeek | 0.27 | 1.10 | 64k | 8,000 | [DeepSeek](https://deepseek.ai/) |
 | Gemini-2.0-Flash-001 | Google | 0.10 | 0.40 | 1,000k | 8,192 | [Google AI](https://ai.google.dev/) |
+| gpt-6-astra | MartLLM (marketplace) | 0.3663 | 1.83 | 1,050k | 128,000 | [MartLLM](https://martllm.com/llm-api-pricing) |
+| gemini-3.8-flash | MartLLM (marketplace) | 0.3750 | 1.88 | 1,049k | 65,536 | [MartLLM](https://martllm.com/llm-api-pricing) |
+| deepseek-v4.1-flash | MartLLM (marketplace) | 0.0025 | 0.0090 | 1,049k | 384,000 | [MartLLM](https://martllm.com/llm-api-pricing) |
 | Qwen2.5-Max | Alibaba | 1.60 | 6.40 | 32k | 8,192 | [Qwen AI](https://qwen.ai/) |
 | Qwen-Plus-0125 | Alibaba | 0.40 | 1.20 | 131k | 8,192 | [Qwen AI](https://qwen.ai/) |
 
